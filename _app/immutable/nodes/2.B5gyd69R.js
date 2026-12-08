@@ -1,0 +1,1 @@
+import"../chunks/DK_QfZzk.js";import{F as e,g as t,m as n}from"../chunks/DCMX-XpT.js";var r=t(`<h1>Welcome to SvelteKit</h1> <p>Visit <a href="https://svelte.dev/docs/kit">svelte.dev/docs/kit</a> to read the documentation</p>`,1);function i(t){var i=r();e(2),n(t,i)}export{i as component};
